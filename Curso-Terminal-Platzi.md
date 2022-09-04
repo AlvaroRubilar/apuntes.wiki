@@ -125,7 +125,7 @@ Cada sistema operativo incorpora un determinado número de comandos básicos, qu
 
 Un comando pueden significar cuatro cosas:
 
-Un programa ejecutable
-Un comando de utilidad de la shell. Esto es un programa en sí mismo, que puede tener funciones. Ejemplo cd
-Una función de shell. Son funciones de shell externas al comando de utilidad. Ejemplo mkdir
-Un alias. Un ejemplo es ls
+-Un programa ejecutable
+-Un comando de utilidad de la shell. Esto es un programa en sí mismo, que puede tener funciones. Ejemplo `cd`
+-Una función de shell. Son funciones de shell externas al comando de utilidad. Ejemplo `mkdir`
+-Un alias. Un ejemplo es `ls`
