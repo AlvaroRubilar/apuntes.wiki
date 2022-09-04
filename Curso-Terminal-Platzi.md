@@ -116,3 +116,16 @@ Para cerrar un proceso en la terminal presionar `CTRL + C`
 En el caso de KDE 
 
 `dolphin nombre_directorio/`
+
+
+## ¿Qué es un comando?
+Un comando es un mensaje enviado al ordenador que provoca una respuesta en este sistema y se comporta como una orden, pues informa al dispositivo informático que debe ejecutar una acción según la indicación que pueda enviarse.
+
+Cada sistema operativo incorpora un determinado número de comandos básicos, que permiten ejecutar las tareas más simples con órdenes directas. A continuación conocerás todo lo relacionado con sistemas operativos basados en UNIX y sus comandos básicos en la terminal.
+
+Un comando pueden significar cuatro cosas:
+
+Un programa ejecutable
+Un comando de utilidad de la shell. Esto es un programa en sí mismo, que puede tener funciones. Ejemplo cd
+Una función de shell. Son funciones de shell externas al comando de utilidad. Ejemplo mkdir
+Un alias. Un ejemplo es ls
