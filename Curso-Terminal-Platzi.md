@@ -21,7 +21,7 @@
 ### Crear un directorio
 
 `mkdir`
-Copiar un archivo:
+### Copiar un archivo:
 
 `cp`
 ### Borrar un archivo
