@@ -1,37 +1,39 @@
 # Curso Terminal Platzi
 
-## Comandos Basicos de la terminal:
-Listar archivos:
+## Comandos Básicos de la terminal
+###  Listar archivos
 
-`ls`
+ `ls`
 
-Listar archivos para ver su peso de una manera mas mas legible
+###  Listar archivos para ver su peso de una manera  más legible
 
-`ls -lh`
-Listar archivos ocultos:
+ `ls -lh`
+
+### Listar archivos ocultos
 
 `ls -a`
-Identificar la ruta en la que estamos en nuestro sistema:
+### Identificar la ruta en la que estamos en nuestro sistema
 
 `pwd`
-Movernos entre directorios:
+### Movernos entre directorios
 
 `cd`
-Crear un directorio:
+### Crear un directorio
 
 `mkdir`
 Copiar un archivo:
 
 `cp`
-Borrar un archivo:
+### Borrar un archivo
 
 `rm`
-Mover un archivo:
+
+### Mover un archivo### 
 
 `mv`
-Borrar un directorio:
+### Borrar un directorio
 
 `rmdir`
-Limpiar la terminal
+### Limpiar la terminal
 
 `clear`
