@@ -33,9 +33,13 @@
 
 ### Ver características de un archivo
 `file nombre_archivo`
+
 ### Crear un directorio
 
 `mkdir "mi Directorio"`
+
+### Crear archivo
+`touch nombre_archivo`
 ### Copiar un archivo:
 
 `cp`
@@ -43,9 +47,19 @@
 
 `rm`
 
+### Borrar archivo con previa consulta
+
+`rm -i`
+
+### Borrar directorio con su contenido
+`rm -ri `
+
 ### Mover un archivo
 
 `mv`
+
+### Mover archivo con otro nombre
+`mv nombre_orginal nuevo_nombre`
 ### Borrar un directorio
 
 `rmdir`
