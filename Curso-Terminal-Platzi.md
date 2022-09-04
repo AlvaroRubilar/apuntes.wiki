@@ -19,6 +19,10 @@
 ### Movernos entre directorios
 
 `cd`
+
+### Ruta Relativa
+
+`cd ./ruta_relativa`
 ### Crear un directorio
 
 `mkdir`
