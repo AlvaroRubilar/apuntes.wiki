@@ -37,3 +37,5 @@ Copiar un archivo:
 ### Limpiar la terminal
 
 `clear`
+
+$x^2+5x$
