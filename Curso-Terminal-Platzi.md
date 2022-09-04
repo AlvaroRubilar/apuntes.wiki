@@ -13,6 +13,10 @@
 ### Listar archivos ocultos
 
 `ls -a`
+
+### Listar archivos por orden de peso
+
+`ls -lS`
 ### Identificar la ruta en la que estamos en nuestro sistema
 
 `pwd`
