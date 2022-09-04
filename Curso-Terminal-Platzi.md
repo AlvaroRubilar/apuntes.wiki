@@ -17,6 +17,9 @@
 ### Listar archivos por orden de peso
 
 `ls -lS`
+
+### Listar en orden contrario
+`ls -lr`
 ### Identificar la ruta en la que estamos en nuestro sistema
 
 `pwd`
@@ -32,7 +35,7 @@
 `file nombre_archivo`
 ### Crear un directorio
 
-`mkdir`
+`mkdir "mi Directorio"`
 ### Copiar un archivo:
 
 `cp`
@@ -49,5 +52,12 @@
 ### Limpiar la terminal
 
 `clear`
+
+### Ver directorios (se debe instalar)
+´tree´
+
+### Ver directorios hasta cierto nivel
+
+`tree -L 2`
 
 $x^2+5x$
