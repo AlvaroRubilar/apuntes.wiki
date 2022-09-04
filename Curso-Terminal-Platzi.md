@@ -80,6 +80,39 @@
 
 `head archivo`
 
-### Ver cabecera archivo hasta cierta linea
+### Ver cabecera archivo hasta cierta línea
 
 `head -n 15 archivo`
+
+### Ver las últimas líneas de un archivo
+
+`tail nombre_archivo`
+
+### Ver las últimas líneas hasta cierta cantidad
+
+`tail -n 20 nombre_archivo`
+
+### Ver archivo completo
+`less nombre_archivo`
+
+Para hacer búsquedas
+
+`/palabra_a_buscar`
+
+### Abrir archivo con aplicación predeterminada
+
+* Mac 
+`open nombre_archivo`
+
+* linux
+`xdg-open nombre_archivo` 
+
+Para cerrar un proceso en la terminal presionar `CTRL + C`
+
+### Abrir un explorador de directorios
+
+`nautilus nombre_directorio/`
+
+En el caso de KDE 
+
+`dolphin nombre_directorio/`
