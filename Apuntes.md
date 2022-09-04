@@ -1,3 +1,3 @@
-Curso Terminal Platzi
+# Apuntes 
 [[Curso Terminal Platzi]]
 
