@@ -1,6 +1,6 @@
 # Curso Terminal Platzi
 
-## Comandos Básicos de la terminal
+## 1. Comandos Básicos de la terminal
 ###  Listar archivos
 
  `ls`
@@ -74,4 +74,12 @@
 
 `tree -L 2`
 
-$x^2+5x$
+## 2. Explorando nuestros archivos
+
+### Ver cabecera archivo
+
+`head archivo`
+
+### Ver cabecera archivo hasta cierta linea
+
+`head -n 15 archivo`
