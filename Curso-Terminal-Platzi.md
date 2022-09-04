@@ -23,6 +23,9 @@
 ### Ruta Relativa
 
 `cd ./ruta_relativa`
+
+### Ver características de un archivo
+`file nombre_archivo`
 ### Crear un directorio
 
 `mkdir`
