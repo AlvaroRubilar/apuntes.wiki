@@ -4,7 +4,8 @@
 ###  Listar archivos
 
  `ls`
-
+### Lista Archivos hacia abajo con más detalle
+`ls -l`
 ###  Listar archivos para ver su peso de una manera  más legible
 
  `ls -lh`
