@@ -28,7 +28,7 @@ Copiar un archivo:
 
 `rm`
 
-### Mover un archivo### 
+### Mover un archivo
 
 `mv`
 ### Borrar un directorio
